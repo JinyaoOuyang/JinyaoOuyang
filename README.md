@@ -28,11 +28,12 @@ An AI-powered workspace that connects job discovery, resume analysis, and applic
 - Designed and built the initial product in four days
 - Next.js, Supabase, OpenRouter, Chrome Extension
 
-### 🎙️ Voice-to-Agent Workspace
-Exploring voice-driven interactions and AI agent workflows.
+### 🖐️ TIAN HE YI PIN — Gesture-Based Interactive Experience
+An immersive, multi-screen showroom experience powered by Leap Motion hand tracking.
 
-- Human-AI interaction
-- Conversational interfaces and rapid prototyping
+- Designed four gesture interactions and a three-screen interface
+- Collaborated with engineers on implementation and on-site testing
+- Spatial interaction, gesture recognition, and HCI
 
 ### 🎨 Interactive Portfolio
 A custom-coded portfolio exploring interactive 3D experiences, motion, and creative frontend development.
