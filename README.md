@@ -1,16 +1,13 @@
-## Hi there 👋
 
-<!--
-**JinyaoOuyang/JinyaoOuyang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Jinyao 👋
 
-Here are some ideas to get you started:
+**Product Designer & Design Engineer**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I design it. I build it. I ship it.
+
+Building AI-powered products at the intersection
+of HCI, design, and engineering.
+
+[Portfolio](https://www.jinyaodesign.com) ·
+[Resume (PDF)](./Resume.pdf) ·
+[Medium](https://medium.com/@ginouyang)
