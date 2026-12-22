@@ -9,5 +9,5 @@ Building AI-powered products at the intersection
 of HCI, design, and engineering.
 
 [Portfolio](https://www.jinyaodesign.com) ·
-[Resume (PDF)](./Resume.pdf) ·
+[Resume (PDF)](Resume) ·
 [Medium](https://medium.com/@ginouyang)
